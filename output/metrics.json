@@ -1,0 +1,40 @@
+{
+  "dataset": {
+    "rows": 30000,
+    "default_rate": 0.0704,
+    "split": {
+      "train": 18000,
+      "val": 6000,
+      "test": 6000
+    },
+    "note": "Synthetic dataset; metrics measured by this script."
+  },
+  "results": [
+    {
+      "model": "RandomForest (scikit-learn)",
+      "threshold": 0.523,
+      "test_f1": 0.5126,
+      "test_precision": 0.5182,
+      "test_recall": 0.5071,
+      "test_roc_auc": 0.9026,
+      "test_pr_auc": 0.5013,
+      "cv_pr_auc_mean": 0.5115,
+      "cv_pr_auc_std": 0.0241,
+      "train_seconds": 5.7,
+      "inference_ms_per_1000_rows": 25.995
+    },
+    {
+      "model": "MLP (PyTorch)",
+      "threshold": 0.834,
+      "test_f1": 0.5139,
+      "test_precision": 0.4671,
+      "test_recall": 0.5711,
+      "test_roc_auc": 0.9102,
+      "test_pr_auc": 0.5383,
+      "cv_pr_auc_mean": 0.5556,
+      "cv_pr_auc_std": 0.0184,
+      "train_seconds": 9.75,
+      "inference_ms_per_1000_rows": 0.299
+    }
+  ]
+}

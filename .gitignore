@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+# Env / secrets
+.env
+*.pem
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+# Local vector store (rebuilt at startup)
+chroma_db/
+
+# Model artifacts
+*.pt
